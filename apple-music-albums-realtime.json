@@ -1,13 +1,13 @@
 {
-  "updatedDate": "2026-12-04T13:11:48.759Z",
+  "updatedDate": "2026-12-04T15:11:16.066Z",
   "totalEntries": 3,
   "entries": [
     {
       "country": "Norway",
-      "rank": 15,
+      "rank": 17,
       "previousRank": 15,
-      "change": "—",
-      "status": "stable",
+      "change": "-2",
+      "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
@@ -15,9 +15,9 @@
     },
     {
       "country": "Belarus",
-      "rank": 22,
-      "previousRank": 15,
-      "change": "-7",
+      "rank": 33,
+      "previousRank": 22,
+      "change": "-11",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -26,8 +26,8 @@
     },
     {
       "country": "Costa Rica",
-      "rank": 37,
-      "previousRank": 41,
+      "rank": 33,
+      "previousRank": 37,
       "change": "+4",
       "status": "up",
       "title": "MUSE",
