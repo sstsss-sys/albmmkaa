@@ -1,23 +1,12 @@
 {
-  "updatedDate": "2026-12-07T15:11:00.970Z",
+  "updatedDate": "2026-12-07T19:12:10.466Z",
   "totalEntries": 5,
   "entries": [
     {
-      "country": "Venezuela",
-      "rank": 49,
-      "previousRank": 49,
-      "change": "—",
-      "status": "stable",
-      "title": "MUSE",
-      "artist": "MUSE y Jimin",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
-      "songLink": "https://music.apple.com/ve/album/muse/1751773074"
-    },
-    {
       "country": "Belarus",
-      "rank": 63,
-      "previousRank": 72,
-      "change": "+9",
+      "rank": 8,
+      "previousRank": 63,
+      "change": "+55",
       "status": "up",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -25,21 +14,21 @@
       "songLink": "https://music.apple.com/by/album/muse/1751773074"
     },
     {
-      "country": "Norway",
-      "rank": 113,
-      "previousRank": 83,
-      "change": "-30",
+      "country": "Venezuela",
+      "rank": 73,
+      "previousRank": 49,
+      "change": "-24",
       "status": "down",
       "title": "MUSE",
-      "artist": "MUSE, Jimin",
+      "artist": "MUSE y Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
-      "songLink": "https://music.apple.com/no/album/muse/1751773074"
+      "songLink": "https://music.apple.com/ve/album/muse/1751773074"
     },
     {
       "country": "Costa Rica",
-      "rank": 125,
-      "previousRank": 163,
-      "change": "+38",
+      "rank": 109,
+      "previousRank": 125,
+      "change": "+16",
       "status": "up",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -47,11 +36,22 @@
       "songLink": "https://music.apple.com/cr/album/muse/1751773074"
     },
     {
+      "country": "Norway",
+      "rank": 123,
+      "previousRank": 113,
+      "change": "-10",
+      "status": "down",
+      "title": "MUSE",
+      "artist": "MUSE, Jimin",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
+      "songLink": "https://music.apple.com/no/album/muse/1751773074"
+    },
+    {
       "country": "Azerbaijan",
-      "rank": 136,
-      "previousRank": 193,
-      "change": "+57",
-      "status": "up",
+      "rank": 199,
+      "previousRank": 136,
+      "change": "-63",
+      "status": "down",
       "title": "FACE - EP",
       "artist": "FACE - EP, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/a1/a5/41a1a5cb-22ac-0cef-a48c-5d00b1727320/196922330674_Cover.jpg/296x296bf.webp",
