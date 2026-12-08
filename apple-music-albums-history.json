@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T07:11:29.992Z",
+  "lastUpdated": "2026-12-08T09:11:29.514Z",
   "entries": [
     {
       "country": "Belarus",
@@ -14,9 +14,9 @@
     },
     {
       "country": "Venezuela",
-      "rank": 142,
-      "previousRank": 140,
-      "change": "-2",
+      "rank": 151,
+      "previousRank": 142,
+      "change": "-9",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -25,9 +25,9 @@
     },
     {
       "country": "Belarus",
-      "rank": 161,
-      "previousRank": 156,
-      "change": "-5",
+      "rank": 167,
+      "previousRank": 161,
+      "change": "-6",
       "status": "down",
       "title": "FACE - EP",
       "artist": "FACE - EP, Jimin",
@@ -36,9 +36,9 @@
     },
     {
       "country": "Costa Rica",
-      "rank": 162,
-      "previousRank": 106,
-      "change": "-56",
+      "rank": 167,
+      "previousRank": 162,
+      "change": "-5",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -47,9 +47,9 @@
     },
     {
       "country": "Norway",
-      "rank": 166,
-      "previousRank": 145,
-      "change": "-21",
+      "rank": 168,
+      "previousRank": 166,
+      "change": "-2",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
