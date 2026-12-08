@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:13:22.754Z",
+  "lastUpdated": "2026-12-08T21:11:44.714Z",
   "entries": [
     {
       "country": "Belarus",
@@ -14,10 +14,10 @@
     },
     {
       "country": "Cape Verde",
-      "rank": 69,
-      "previousRank": null,
-      "change": "RE",
-      "status": "RE",
+      "rank": 24,
+      "previousRank": 69,
+      "change": "+45",
+      "status": "up",
       "title": "FACE - EP",
       "artist": "FACE - EP, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/a1/a5/41a1a5cb-22ac-0cef-a48c-5d00b1727320/196922330674_Cover.jpg/296x296bf.webp",
@@ -25,9 +25,9 @@
     },
     {
       "country": "Costa Rica",
-      "rank": 147,
-      "previousRank": 133,
-      "change": "-14",
+      "rank": 170,
+      "previousRank": 147,
+      "change": "-23",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
