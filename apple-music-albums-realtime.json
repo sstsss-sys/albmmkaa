@@ -1,13 +1,13 @@
 {
-  "updatedDate": "2026-12-11T23:14:22.753Z",
+  "updatedDate": "2026-12-12T01:14:29.410Z",
   "totalEntries": 1,
   "entries": [
     {
       "country": "Belarus",
-      "rank": 14,
+      "rank": 23,
       "previousRank": 14,
-      "change": "—",
-      "status": "stable",
+      "change": "-9",
+      "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
