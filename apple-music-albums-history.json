@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-14T11:11:19.610Z",
+  "lastUpdated": "2026-12-14T13:14:21.136Z",
   "entries": [
     {
       "country": "Venezuela",
-      "rank": 122,
-      "previousRank": 116,
-      "change": "-6",
+      "rank": 126,
+      "previousRank": 122,
+      "change": "-4",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -14,9 +14,9 @@
     },
     {
       "country": "Costa Rica",
-      "rank": 169,
-      "previousRank": 140,
-      "change": "-29",
+      "rank": 171,
+      "previousRank": 169,
+      "change": "-2",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -25,9 +25,9 @@
     },
     {
       "country": "Belarus",
-      "rank": 170,
-      "previousRank": 142,
-      "change": "-28",
+      "rank": 190,
+      "previousRank": 170,
+      "change": "-20",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
