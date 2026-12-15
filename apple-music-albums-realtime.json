@@ -1,13 +1,13 @@
 {
-  "updatedDate": "2026-12-15T05:11:56.629Z",
+  "updatedDate": "2026-12-15T07:11:43.913Z",
   "totalEntries": 1,
   "entries": [
     {
       "country": "Cape Verde",
-      "rank": 155,
-      "previousRank": 178,
-      "change": "+23",
-      "status": "up",
+      "rank": 174,
+      "previousRank": 155,
+      "change": "-19",
+      "status": "down",
       "title": "FACE - EP",
       "artist": "FACE - EP, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/a1/a5/41a1a5cb-22ac-0cef-a48c-5d00b1727320/196922330674_Cover.jpg/296x296bf.webp",
