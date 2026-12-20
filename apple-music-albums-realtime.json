@@ -1,5 +1,5 @@
 {
-  "updatedDate": "2026-12-20T13:11:13.459Z",
+  "updatedDate": "2026-12-20T15:10:46.205Z",
   "totalEntries": 3,
   "entries": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "country": "Kazakhstan",
-      "rank": 78,
-      "previousRank": 73,
-      "change": "-5",
+      "rank": 81,
+      "previousRank": 78,
+      "change": "-3",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -26,9 +26,9 @@
     },
     {
       "country": "Belarus",
-      "rank": 161,
-      "previousRank": 88,
-      "change": "-73",
+      "rank": 173,
+      "previousRank": 161,
+      "change": "-12",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
