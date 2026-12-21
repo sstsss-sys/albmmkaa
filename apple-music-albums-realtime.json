@@ -1,13 +1,13 @@
 {
-  "updatedDate": "2026-12-21T05:12:06.723Z",
+  "updatedDate": "2026-12-21T07:14:26.522Z",
   "totalEntries": 2,
   "entries": [
     {
       "country": "Costa Rica",
-      "rank": 30,
+      "rank": 34,
       "previousRank": 30,
-      "change": "—",
-      "status": "stable",
+      "change": "-4",
+      "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
@@ -15,9 +15,9 @@
     },
     {
       "country": "Kazakhstan",
-      "rank": 107,
-      "previousRank": 105,
-      "change": "-2",
+      "rank": 108,
+      "previousRank": 107,
+      "change": "-1",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
