@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22T19:14:09.098Z",
+  "lastUpdated": "2026-12-22T21:14:43.352Z",
   "entries": [
     {
       "country": "Costa Rica",
-      "rank": 57,
-      "previousRank": 56,
-      "change": "-1",
+      "rank": 77,
+      "previousRank": 57,
+      "change": "-20",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -14,10 +14,10 @@
     },
     {
       "country": "Macau",
-      "rank": 191,
-      "previousRank": 186,
-      "change": "-5",
-      "status": "down",
+      "rank": 131,
+      "previousRank": 191,
+      "change": "+60",
+      "status": "up",
       "title": "MUSE",
       "artist": "MUSE、Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
