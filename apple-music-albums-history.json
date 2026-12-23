@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-23T21:18:55.097Z",
+  "lastUpdated": "2026-12-23T23:12:18.519Z",
   "entries": [
     {
       "country": "Bhutan",
-      "rank": 16,
-      "previousRank": 14,
-      "change": "-2",
-      "status": "down",
+      "rank": 11,
+      "previousRank": 16,
+      "change": "+5",
+      "status": "up",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
@@ -14,10 +14,10 @@
     },
     {
       "country": "Macau",
-      "rank": 170,
+      "rank": 173,
       "previousRank": 170,
-      "change": "—",
-      "status": "stable",
+      "change": "-3",
+      "status": "down",
       "title": "MUSE",
       "artist": "MUSE、Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
