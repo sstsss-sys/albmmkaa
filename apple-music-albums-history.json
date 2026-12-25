@@ -1,27 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T13:11:20.742Z",
+  "lastUpdated": "2026-12-25T17:15:11.300Z",
   "entries": [
     {
       "country": "Bhutan",
-      "rank": 72,
-      "previousRank": 52,
-      "change": "-20",
+      "rank": 102,
+      "previousRank": 72,
+      "change": "-30",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
       "songLink": "https://music.apple.com/bt/album/muse/1751773074"
-    },
-    {
-      "country": "Solomon Islands",
-      "rank": 168,
-      "previousRank": 137,
-      "change": "-31",
-      "status": "down",
-      "title": "MUSE",
-      "artist": "MUSE, Jimin",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
-      "songLink": "https://music.apple.com/sb/album/muse/1751773074"
     }
   ]
 }
