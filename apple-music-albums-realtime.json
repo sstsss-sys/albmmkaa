@@ -1,12 +1,12 @@
 {
-  "updatedDate": "2026-12-25T11:16:27.301Z",
+  "updatedDate": "2026-12-25T13:11:20.742Z",
   "totalEntries": 2,
   "entries": [
     {
       "country": "Bhutan",
-      "rank": 52,
-      "previousRank": 37,
-      "change": "-15",
+      "rank": 72,
+      "previousRank": 52,
+      "change": "-20",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -15,9 +15,9 @@
     },
     {
       "country": "Solomon Islands",
-      "rank": 137,
-      "previousRank": 127,
-      "change": "-10",
+      "rank": 168,
+      "previousRank": 137,
+      "change": "-31",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
