@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-26T19:11:19.324Z",
+  "lastUpdated": "2026-12-26T21:15:16.534Z",
   "entries": [
     {
       "country": "Belarus",
-      "rank": 21,
-      "previousRank": null,
-      "change": "RE",
-      "status": "RE",
+      "rank": 23,
+      "previousRank": 21,
+      "change": "-2",
+      "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
@@ -14,9 +14,9 @@
     },
     {
       "country": "Venezuela",
-      "rank": 64,
-      "previousRank": 62,
-      "change": "-2",
+      "rank": 75,
+      "previousRank": 64,
+      "change": "-11",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -25,9 +25,9 @@
     },
     {
       "country": "Venezuela",
-      "rank": 170,
-      "previousRank": 168,
-      "change": "-2",
+      "rank": 188,
+      "previousRank": 170,
+      "change": "-18",
       "status": "down",
       "title": "FACE - EP",
       "artist": "Explícita y FACE - EP y Jimin",
