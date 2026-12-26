@@ -1,11 +1,22 @@
 {
-  "lastUpdated": "2026-12-26T17:12:15.093Z",
+  "lastUpdated": "2026-12-26T19:11:19.324Z",
   "entries": [
     {
+      "country": "Belarus",
+      "rank": 21,
+      "previousRank": null,
+      "change": "RE",
+      "status": "RE",
+      "title": "MUSE",
+      "artist": "MUSE, Jimin",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
+      "songLink": "https://music.apple.com/by/album/muse/1751773074"
+    },
+    {
       "country": "Venezuela",
-      "rank": 62,
-      "previousRank": 59,
-      "change": "-3",
+      "rank": 64,
+      "previousRank": 62,
+      "change": "-2",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -14,10 +25,10 @@
     },
     {
       "country": "Venezuela",
-      "rank": 168,
-      "previousRank": null,
-      "change": "RE",
-      "status": "RE",
+      "rank": 170,
+      "previousRank": 168,
+      "change": "-2",
+      "status": "down",
       "title": "FACE - EP",
       "artist": "Explícita y FACE - EP y Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/a1/a5/41a1a5cb-22ac-0cef-a48c-5d00b1727320/196922330674_Cover.jpg/296x296bf.webp",
