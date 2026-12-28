@@ -1,12 +1,12 @@
 {
-  "updatedDate": "2026-12-28T17:13:13.446Z",
+  "updatedDate": "2026-12-28T19:15:03.941Z",
   "totalEntries": 4,
   "entries": [
     {
       "country": "Bhutan",
-      "rank": 32,
-      "previousRank": 24,
-      "change": "-8",
+      "rank": 41,
+      "previousRank": 32,
+      "change": "-9",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -14,10 +14,21 @@
       "songLink": "https://music.apple.com/bt/album/muse/1751773074"
     },
     {
+      "country": "Costa Rica",
+      "rank": 50,
+      "previousRank": 54,
+      "change": "+4",
+      "status": "up",
+      "title": "MUSE",
+      "artist": "MUSE y Jimin",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
+      "songLink": "https://music.apple.com/cr/album/muse/1751773074"
+    },
+    {
       "country": "Belarus",
-      "rank": 36,
-      "previousRank": 22,
-      "change": "-14",
+      "rank": 51,
+      "previousRank": 36,
+      "change": "-15",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE, Jimin",
@@ -25,21 +36,10 @@
       "songLink": "https://music.apple.com/by/album/muse/1751773074"
     },
     {
-      "country": "Costa Rica",
-      "rank": 54,
-      "previousRank": 53,
-      "change": "-1",
-      "status": "down",
-      "title": "MUSE",
-      "artist": "MUSE y Jimin",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/296x296bf.webp",
-      "songLink": "https://music.apple.com/cr/album/muse/1751773074"
-    },
-    {
       "country": "Venezuela",
-      "rank": 70,
-      "previousRank": 69,
-      "change": "-1",
+      "rank": 85,
+      "previousRank": 70,
+      "change": "-15",
       "status": "down",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
