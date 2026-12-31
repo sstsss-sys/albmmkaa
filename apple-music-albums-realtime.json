@@ -1,12 +1,12 @@
 {
-  "updatedDate": "2026-12-31T03:11:58.953Z",
+  "updatedDate": "2026-12-31T05:11:47.023Z",
   "totalEntries": 2,
   "entries": [
     {
       "country": "Costa Rica",
-      "rank": 135,
-      "previousRank": 155,
-      "change": "+20",
+      "rank": 133,
+      "previousRank": 135,
+      "change": "+2",
       "status": "up",
       "title": "MUSE",
       "artist": "MUSE y Jimin",
@@ -15,10 +15,10 @@
     },
     {
       "country": "Myanmar",
-      "rank": 177,
+      "rank": 189,
       "previousRank": 177,
-      "change": "—",
-      "status": "stable",
+      "change": "-12",
+      "status": "down",
       "title": "FACE - EP",
       "artist": "FACE - EP, Jimin",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/a1/a5/41a1a5cb-22ac-0cef-a48c-5d00b1727320/196922330674_Cover.jpg/296x296bf.webp",
